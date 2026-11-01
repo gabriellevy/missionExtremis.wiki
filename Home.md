@@ -2,6 +2,8 @@ Le wiki est sur notion : https://app.notion.com/p/wiki-extremis/Mission-Extremis
 
 # À faire
 
+-> meilleur affichage des persos possédés, recrutables, de leur état actuel...
+
 -> regarder le log et le rendre plus clair / lisible
 
 vie entre les aventures :  (récupération...)
