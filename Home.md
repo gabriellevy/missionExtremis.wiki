@@ -3,3 +3,9 @@ Le wiki est sur notion : https://app.notion.com/p/wiki-extremis/Mission-Extremis
 # À faire
 vie entre les aventures :  (récupération...)
 -> https://app.notion.com/p/wiki-extremis/La-vie-entre-les-aventures-4097e0b4d004808e9c2bed20644c1098?source=copy_link
+
+## Long terme
+Application de création de perso
+* la même ou séparée
+* exportable sous notion ?
+* intégré immédiatement en PR via mistral ? Je suis mis au courant via github ?
