@@ -13,3 +13,8 @@ vie entre les aventures :  (récupération...)
 ### Serveur distant
 Tournant en permanence et testable par n'importe qui.
 (système de connexion intéressant mais aps vraiment nécessaire et même chiant dans un premier temps)
+
+### Carte de visualisation du monde
+Les missions et les persos y sont localisés.
+Aller à une mission prend du temps.
+Les quartiers ont des effets/caracs par exemple un niveau d'instabilité qui augmente quand les missions ratent.
