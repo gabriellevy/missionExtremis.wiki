@@ -4,6 +4,8 @@ Le wiki est sur notion : https://app.notion.com/p/wiki-extremis/Mission-Extremis
 vie entre les aventures :  (récupération...)
 -> https://app.notion.com/p/wiki-extremis/La-vie-entre-les-aventures-4097e0b4d004808e9c2bed20644c1098?source=copy_link
 
+blablahop
+
 ## Long terme
 ### Application de création de perso
 * la même ou séparée
