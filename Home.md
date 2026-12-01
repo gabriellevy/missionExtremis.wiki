@@ -8,6 +8,18 @@ vie entre les aventures :  (récupération...)
 * Aller à une mission prend du temps.
 * Les quartiers ont des effets/caracs par exemple un niveau d'instabilité qui augmente quand les missions ratent.
 
+### prompt vibe pour remplacer une tuile : 
+
+Transforme cette image en suivant les recommandations suivantes : 
+* même taille exactement
+* conserve les noms des villes mais supprime complètement les autres données textuelles, en particulier les nombres sur les routes
+* conserve les routes rouges et oranges, en leur donnant une apparence de routes
+* conserve fleuves et parcs
+
+Convertis l'apparence de cette image en vue stylisée comme une vue satellite dessinée en exagérant la forme de tout pour un style proche de celui de cette carte de middenheim : https://cubicle7games.com/media/magefan_blog/2020/11/MH-Map-1-1.jpg
+
+Note que la Ville doit être représentée comme la région parisienne de notre époque mais en un peu plus futuriste comme dans le monde d'Extremis.
+
 ## Long terme
 ### Application de création de perso
 * la même ou séparée
