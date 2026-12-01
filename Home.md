@@ -10,7 +10,7 @@ vie entre les aventures :  (récupération...)
 
 ### prompt vibe pour remplacer une tuile : 
 
-Transforme cette image en suivant les recommandations suivantes : 
+Transforme cette image https://github.com/gabriellevy/missionExtremis/blob/main/src/main/resources/static/carte/tuiles/12/2075/1410.png en suivant les recommandations suivantes : 
 * même taille exactement
 * conserve les noms des villes mais supprime complètement les autres données textuelles, en particulier les nombres sur les routes
 * conserve les routes rouges et oranges, en leur donnant une apparence de routes
